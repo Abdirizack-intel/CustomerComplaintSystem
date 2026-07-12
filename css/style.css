@@ -1,0 +1,133 @@
+body{
+    margin:0;
+    padding:0;
+    font-family:Arial,sans-serif;
+    background:#f4f7fb;
+}
+
+.container{
+    width:350px;
+    margin:60px auto;
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,.1);
+}
+
+h2{
+    text-align:center;
+    color:#0066cc;
+}
+
+input{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+    box-sizing:border-box;
+}
+
+input[type=submit]{
+    background:#0066cc;
+    color:white;
+    border:none;
+    cursor:pointer;
+}
+
+input[type=submit]:hover{
+    background:#004c99;
+}
+
+p{
+    text-align:center;
+}
+.navbar{
+background:#0066cc;
+padding:15px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+color:white;
+}
+
+.navbar a{
+color:white;
+text-decoration:none;
+margin-left:20px;
+font-weight:bold;
+}
+
+.dashboard{
+padding:30px;
+}
+
+.cards{
+display:flex;
+gap:20px;
+flex-wrap:wrap;
+margin-top:30px;
+}
+
+.card{
+background:white;
+width:220px;
+padding:25px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,.15);
+text-align:center;
+}
+
+.card h2{
+font-size:40px;
+margin:0;
+color:#0066cc;
+}
+
+.card p{
+font-size:18px;
+}
+select,
+textarea{
+width:100%;
+padding:12px;
+margin:10px 0;
+box-sizing:border-box;
+font-size:16px;
+}
+table{
+width:100%;
+border-collapse:collapse;
+margin-top:20px;
+background:white;
+}
+
+table th{
+background:#0066cc;
+color:white;
+padding:12px;
+}
+
+table td{
+padding:12px;
+border:1px solid #ddd;
+}
+
+.pending{
+background:orange;
+padding:5px 10px;
+color:white;
+border-radius:5px;
+}
+
+.progress{
+background:blue;
+padding:5px 10px;
+color:white;
+border-radius:5px;
+}
+
+.resolved{
+background:green;
+padding:5px 10px;
+color:white;
+border-radius:5px;
+}
